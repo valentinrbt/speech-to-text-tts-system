@@ -8,7 +8,7 @@ L'une des réussites du projet est la capacité du modèle à reconstruire des s
 
 | Signal Original (Réel) | Signal Généré (TTS) |
 |:---:|:---:|
-| ![Spectrogramme Réel](tts_real.png) | ![Spectrogramme Généré](tts_generated.png) |
+| ![Spectrogramme Réel](docs/images/tts_real.png) | ![Spectrogramme Généré](docs/images/tts_generated.png) |
 
 *La similarité des harmoniques montre la robustesse de l'encodeur audio utilisé.*
 
